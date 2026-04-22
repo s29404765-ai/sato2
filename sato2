@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SMILE</title>
+<style>
+body {
+    margin: 0;
+    background: black;
+    overflow: hidden;
+}
+video {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+</style>
+</head>
+<body>
+
+<video id="vid" autoplay>
+    <source src="https://parad1st.github.io/Screamer/video.mp4" type="video/mp4">
+</video>
+
+<script>
+document.title = "SMILE";
+
+// попытка включить звук после клика
+document.body.addEventListener("click", () => {
+    document.getElementById("vid").muted = false;
+});
+</script>
+
+</body>
+</html>
